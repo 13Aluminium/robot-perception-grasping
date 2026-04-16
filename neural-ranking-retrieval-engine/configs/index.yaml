@@ -1,0 +1,3 @@
+n_items: 20000
+embedding_dim: 64
+index_type: IVF64,Flat

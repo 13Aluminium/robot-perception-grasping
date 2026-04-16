@@ -1,0 +1,3 @@
+model: yolov8n.pt
+conf_threshold: 0.25
+image_size: 640

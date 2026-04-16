@@ -1,0 +1,5 @@
+env_id: Humanoid-v4
+seed: 123
+total_steps: 15000
+rollout_steps: 2048
+reward_scale: 0.9

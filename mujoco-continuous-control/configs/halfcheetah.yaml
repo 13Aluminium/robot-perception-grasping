@@ -1,0 +1,5 @@
+env_id: HalfCheetah-v4
+seed: 42
+total_steps: 10000
+rollout_steps: 1024
+reward_scale: 1.0

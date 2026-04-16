@@ -1,0 +1,5 @@
+env_id: Ant-v4
+seed: 7
+total_steps: 12000
+rollout_steps: 1024
+reward_scale: 1.1
